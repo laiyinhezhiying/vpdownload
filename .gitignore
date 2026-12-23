@@ -1,0 +1,11 @@
+.venv/
+downloads/
+__pycache__/
+*.pyc
+config.json
+cookies.txt
+android_app/.gradle/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+.idea/
